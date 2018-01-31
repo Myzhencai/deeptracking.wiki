@@ -290,6 +290,7 @@ There is nothing wrong, but you can see that this should be a complete 3d model 
 
 
 train.py results:
+`
 Just to be a small demonstration, my padding data is very small but the machine actually collapsed. Just to prove that the environment is indeed built correctly it is only the hardware constraints led to the results are not satisfactory.
 Since the validation function requires well-trained model result data, I have not been able to demonstrate any training so can not show the validate part:
 2018-01-29 20:55:35 __main __ [INFO] train.py:222 Setup Datasets
@@ -366,7 +367,7 @@ nn.Sequential {
 2018-01-29 20:55:44 __main __ [SLACK] train.py:256 Train Terminated at 2018/01/29 20:55:44
 2018-01-29 20:55:44 __main __ [SLACK] train.py:257 Total Epoch: 0
 Best Validation Loss: 1000
-
+`
 Training results can be seen up (text)and it is also the  needs  the in the up picture.
 And tools can be generated tools csv documents will be displayed:
 
