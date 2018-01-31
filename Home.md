@@ -148,12 +148,13 @@ First find the location of the relevant dataset combined with the author suggest
 2)Replace plyparser
 Since the author did not provide code for ply parsing , so readers need to replace the file bellow:
 `
-"""
+
+
 
 Transforms contain utility functions to manipulate pointclouds
 
     date : 2017-20-03
-"""
+
 
 __author__ = "Mathieu Garon"
 __version__ = "0.0.1"
