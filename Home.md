@@ -122,10 +122,16 @@ The official website to download version 1.3.0 unzip then go into the package to
 13.pytorch (because of my python3.4 so github source is installed)
 https://github.com/pytorch/pytorch.git
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/RjsdZK.png)
+
 14. Hugh Perkins's pytorch
 The general process is Figure 1, of course, will jump to install torch: https://github.com/torch/distro.git
 Click the link in Figure 2 to get it: http://torch.ch/docs/getting-started.html#_
 Torch installed, and then return to the first figure in the process to go.
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/bhSKKs.png)
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/OebjEK.png)
 
 
 All dependencies are generally set up. Of course, the author provided the docker file, but the fatal error was that it could not be configured with python-aruco (tried n different builds).
