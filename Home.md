@@ -280,19 +280,23 @@ So far all the basic operation of the project is to complete the introduction.
 Implementation process
     According to the author's paper  and ppt , we need to generate_synthetic_data.py, generate_real_data.py to generate the previous frame and current frame in the figure below, and then use the merge_datasets.py tools in deeptracking to mix them as a training set. Similarly, the same procedure can be used to generate the verification set.
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/BxplsB.png)
 
 generate_synthetic_data.py Running Results:
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/qDcJY9.png)
 
    As shown in the figure, there will be overflow in the normal calculation in the dragon model. The resulting picture is very  far from the paper. According to the paper, the picture should be a picture of the dragon with no background in Figure 1. For other models such as skull
 
 
-
+![](https://github.com/Myzhencai/deeptracking/blob/develop/TROEls.png)
+![](https://github.com/Myzhencai/deeptracking/blob/develop/guuvzb.png)
 
 generate_real_data.py Demonstration result:
 
 There is nothing wrong, but you can see that this should be a complete 3d model but seems it produce less than ideal results.
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/gGmBtl.png)
 
 train.py results:
 ```jsx:
@@ -373,11 +377,16 @@ nn.Sequential {
 2018-01-29 20:55:44 __main __ [SLACK] train.py:257 Total Epoch: 0
 Best Validation Loss: 1000
 ```
+![](https://github.com/Myzhencai/deeptracking/blob/develop/RDbiNO.png)
+
 Training results can be seen up (text)and it is also the  needs  the in the up picture.
 And tools can be generated tools csv documents will be displayed:
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/HEts3g.png)
 
 As you can see, occlution can also be used as a verification part because it is also a video file, so it matches what the author says to accurately track the occluded objects in real time with 6 free-throws, like a pair of fluoroscopy eyes. But my graphics card generated all the jagged things pictured here, which should produce the same thing as the one below. As to why there is such a problem, my opinion is caused by the computing power of the graphics card. The author's opinion is a code issue. Currently, he is carrying out the second phase of upgrade and is also handling my problem. https://github.com/lvsn/deeptracking/issues/9
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/8ti6Ad.png)
 
 Please refer to my questions on the code in the project on the issue of the code, you can see the specific process of each step, mainly the graphics calculated a lot of non and beneficial phenomenon.
 
