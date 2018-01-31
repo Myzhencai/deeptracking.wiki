@@ -34,7 +34,10 @@ set the python3 as default.
 In the official website to download. Py file sudo python can install it to python3
 4.install tqdm
 
+
 ![](https://github.com/Myzhencai/deeptracking/blob/develop/rCh2er.png)
+
+
 
 
 
