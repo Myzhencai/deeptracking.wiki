@@ -63,7 +63,15 @@ sudo apt-get install python3-numpy
 Then :
 6.1 Install libfreenect2 + py3freenect2
 First of all, to install libfreenect2 Because of the subsequent installation process will use one of these very important library opengl and glfw (follow-up by pip install their respective python parser so that can be import  in Python)
+
 libfreenect2: https://github.com/OpenKinect/libfreenect2.git
+
+![](https://github.com/Myzhencai/deeptracking/blob/master/9Oqqwm.png)
+
+
+
+
+
 
 
 
