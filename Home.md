@@ -1,7 +1,7 @@
 # Dependences_installation
 
 1.Graphics driver for navida
-
+![]( deeptracking/YvJ9qx.png )
 
 2.The default is python3 (the author uses python3 programming)
 
