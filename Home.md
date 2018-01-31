@@ -1,4 +1,5 @@
 # Dependences_installation
+
 1. Graphics driver for navida
 
 
