@@ -1,6 +1,6 @@
 # Dependences_installation
 
-1. Graphics driver for navida
+1.Graphics driver for navida
 
 
 2.The default is python3 (the author uses python3 programming)
