@@ -77,6 +77,8 @@ libfreenect2: https://github.com/OpenKinect/libfreenect2.git
 
 py3freenect:https://github.com/MathGaron/py3freenect2.git
 
+![](https://github.com/Myzhencai/deeptracking/blob/master/mk1twu.png)
+
 afer all do:
 pip install PyOpenGL PyOpenGL_accelerate
 pip install glfw
@@ -108,7 +110,9 @@ cd build
 cmake -D CMAKE_BUILD_TYPE = RELEASE -D CMAKE_INSTALL_PREFIX = / usr / local -D BUILD_NEW_PYTHON_SUPPORT = ON -D PYTHON_EXECUTABLE = $ (which python3) ..
 make -j7
 sudo make install
+
 12.Python-aruco (error prone)
+![](https://github.com/Myzhencai/deeptracking/blob/develop/Z1r2Lx.png)
 
 
 
