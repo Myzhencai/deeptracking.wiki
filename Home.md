@@ -32,6 +32,7 @@ set the python3 as default.
 
 3.Install pip
 In the official website to download. Py file sudo python can install it to python3
+
 4.install tqdm
 
 
