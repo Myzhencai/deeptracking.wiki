@@ -175,10 +175,14 @@ Since the author imported the data mainly by the json file when running the proj
 1)json file settings
 First find the location of the relevant dataset combined with the author suggested in the json file  to find the corresponding file link location.
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/k4sAVf.png)
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/tBdtx8.png)
+
 2)Replace plyparser
 Since the author did not provide code for ply parsing , so readers need to replace the file bellow:
 
-
+![](https://github.com/Myzhencai/deeptracking/blob/develop/6dWviT.png)
 
 ```jxs:
 Transforms contain utility functions to manipulate pointclouds
@@ -272,6 +276,7 @@ class PlyParser:
 So far all the basic operation of the project is to complete the introduction.
 
 # Implementation_process
+
 Implementation process
     According to the author's paper  and ppt , we need to generate_synthetic_data.py, generate_real_data.py to generate the previous frame and current frame in the figure below, and then use the merge_datasets.py tools in deeptracking to mix them as a training set. Similarly, the same procedure can be used to generate the verification set.
 
