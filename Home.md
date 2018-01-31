@@ -147,11 +147,11 @@ First find the location of the relevant dataset combined with the author suggest
 
 2)Replace plyparser
 Since the author did not provide code for ply parsing , so readers need to replace the file bellow:
-`
 
 
 
-Transforms contain utility functions to manipulate pointclouds
+
+`Transforms contain utility functions to manipulate pointclouds
 
     date : 2017-20-03
 
@@ -236,8 +236,8 @@ class PlyParser:
         vertex['y'] = points[:, 1]
         vertex['z'] = points[:, 2]
         el = PlyElement.describe(vertex, 'vertex')
-        PlyData([el], text=ascii).write(path)
-`
+        PlyData([el], text=ascii).write(path)`
+
 
 So far all the basic operation of the project is to complete the introduction.
 
