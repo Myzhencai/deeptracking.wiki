@@ -143,14 +143,20 @@ Since the author did not provide the corresponding data,so readers need to downl
 
 1)For 3-dimensional coverings:
 You can download a random occlusion from http://graphics.stanford.edu/data/3Dscanrep/.
-
+![](https://github.com/Myzhencai/deeptracking/blob/develop/1I6snF.png)
 
 
 2)For background image:
 As the background image required to be consistent with the format of the pictures provided by the author(raw_training dataset), so we just selected sun3d database as mentioned in the author's paper,
 Readers can go to the official website: http://sun3d.cs.princeton.edu/ download
 
+![](https://github.com/Myzhencai/deeptracking/blob/develop/vQkaRw.png)
+
 BTW,you also need special tools to download data sets from this  website
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/btIHXX.png)
+
+![](https://github.com/Myzhencai/deeptracking/blob/develop/hlngjE.png)
 
 
 At this point, the data required for data augmentation on the completion of the introduction.
