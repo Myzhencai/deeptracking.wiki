@@ -1,0 +1,4 @@
+#Docker file : 
+  the docker file is build based on the dockerfile shared by the author ,according to my test it can be completed with all dependences installed .But there still some issue with the runing with generate_synthetic_data and generate_real_data cause they need to initial a window in docker . The docker file can not show windows without some special commants.I will working on it after I finished the project.NOTE : the docker file do can be used to train for th e data ,so we may can seprate this project to three parts : generating data . training . testing.(will share the work later)
+#Anaconda 
+   we can also easily install everything in anaconda but there should be a issue with python-aruco cause when you install opencv from source you will get the error that you can not add the python(for anaconda) library path to the cmake file.
