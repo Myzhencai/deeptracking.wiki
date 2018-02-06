@@ -58,7 +58,7 @@ In the official website to download. Py file sudo python can install it to pytho
 
 
 5.numpy 
-sudo apt-get install python3-numpy
+sudo apt-get install python3-numpy(the version can not be 1.14.0 or this can make the error showed bellow)
 6.opengl and glfw installed in accordance with libfreenect2
 Then :
 6.1 Install libfreenect2 + py3freenect2
@@ -84,7 +84,7 @@ pip install PyOpenGL PyOpenGL_accelerate
 pip install glfw
 7.plyfile 
 
-pip install plyfile
+pip install plyfile(the author recommend to use version 0.4 and you can install it by source !!!!!!)
 8.scipy
 
 sudo apt-get install python3-scipy
@@ -98,7 +98,7 @@ sudo pip install slackclient
 
 sudo apt-get install python3-pil
 
-11.opencv3.4
+11.opencv3.1.0(can not be opencv3.4 cause I failed many times !!!!!)
 Official website and this  can be installed crrectly due to follow-up to install python-aruco (very tedious requirements are highly easy to install the wrong, I remember must be 1.3.0 version !!!!!!) (red is a required item)
 All in accordance with the official website document install in linux operation, in addition to cmake part
 
